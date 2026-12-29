@@ -1,0 +1,73 @@
+export const songs = [
+  {
+    id: 1,
+    title: "Midnight City",
+    artist: "M83",
+    album: "Hurry Up, We're Dreaming",
+    duration: "4:03",
+    cover: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600&q=85",
+    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+    tag: "Dream Pop",
+  },
+  {
+    id: 2,
+    title: "Golden",
+    artist: "Ambient Avenue",
+    album: "Golden Hour",
+    duration: "3:42",
+    cover: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=600&q=85",
+    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3",
+    tag: "Chill",
+  },
+  {
+    id: 3,
+    title: "Afterglow",
+    artist: "Nova",
+    album: "The After Hours",
+    duration: "3:18",
+    cover: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=600&q=85",
+    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-3.mp3",
+    tag: "Electronic",
+  },
+  {
+    id: 4,
+    title: "Blue Horizon",
+    artist: "The Coastline",
+    album: "Open Water",
+    duration: "4:26",
+    cover: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=600&q=85",
+    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-4.mp3",
+    tag: "Indie",
+  },
+  {
+    id: 5,
+    title: "Velvet Skies",
+    artist: "Luna Grey",
+    album: "Soft Focus",
+    duration: "3:56",
+    cover: "https://images.unsplash.com/photo-1519681393784-d120267933ba?w=600&q=85",
+    audio: "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-5.mp3",
+    tag: "R&B",
+  },
+];
+
+export const playlists = [
+  {
+    title: "Late Night Vibes",
+    subtitle: "For the hours that feel endless",
+    image: "https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=700&q=85",
+    count: "32 tracks",
+  },
+  {
+    title: "Deep Focus",
+    subtitle: "Find your own frequency",
+    image: "https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=700&q=85",
+    count: "24 tracks",
+  },
+  {
+    title: "Golden Hour",
+    subtitle: "A little light goes a long way",
+    image: "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=700&q=85",
+    count: "18 tracks",
+  },
+];
