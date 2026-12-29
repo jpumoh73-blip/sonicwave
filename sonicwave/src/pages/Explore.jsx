@@ -1,4 +1,0 @@
-import SongCard from "../components/SongCard";
-export default function Explore({ songs, onPlay, currentSong }) {
-  return <main className="content simple-page"><span className="section-kicker">FIND YOUR NEXT FAVOURITE</span><h1>Explore sounds.</h1><p className="page-intro">A collection of tracks to set the tone for whatever comes next.</p><div className="song-grid">{songs.map((song) => <SongCard key={song.id} song={song} onPlay={onPlay} active={currentSong?.id === song.id} />)}</div></main>;
-}

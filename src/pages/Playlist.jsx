@@ -1,4 +1,3 @@
-
 import { ArrowLeft, Play, Plus, Trash2, Music2 } from "lucide-react";
 
 export default function Playlist({
