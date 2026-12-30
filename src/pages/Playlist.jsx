@@ -7,7 +7,7 @@ export default function Playlist({
   onBack,
   onAddSong,
   onRemoveSong,
-  isCustom,
+  isCustom, 
 }) {
   const playlistSongs = playlist.songs || allSongs.slice(0, 3);
 

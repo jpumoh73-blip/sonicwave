@@ -6,7 +6,7 @@ import MusicPlayer from "./components/MusicPlayer";
 import Home from "./pages/Home";
 import Explore from "./pages/Explore";
 import Library from "./pages/Library";
-import Playlist from "./pages/Playlist";
+import Playlist from "./pages/Playlist.jsx";
 import { songs, playlists } from "./data/songs";
 import "./css/App.css";
 
